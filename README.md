@@ -130,11 +130,12 @@ npm start
 
 ---
 
-## 9. Live Deployment & Portfolio Link
+## 9. Live Deployment, Portfolio & Demo Video
 
 - **Live Deployment:** [https://web-ass-8.vercel.app/](https://web-ass-8.vercel.app/)
 - **GitHub Repository:** [https://github.com/anjalimishra-0007/WEB_ASS-8](https://github.com/anjalimishra-0007/WEB_ASS-8)
 - **Personal Developer Domain:** [https://anjalimishra.dev](https://anjalimishra.dev)
+- **YouTube Walkthrough Video:** [https://youtu.be/ifjIfBH-3RU](https://youtu.be/ifjIfBH-3RU)
 
 ---
 

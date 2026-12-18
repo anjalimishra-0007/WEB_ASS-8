@@ -38,8 +38,9 @@ yarn-error.log*
 /data/*.db
 /data/*.db-*
 
-# generated demo videos
+# generated demo videos & thumbnail
 *.mp4
+personapulse-youtube-thumbnail.jpg
 
 # vercel
 .vercel
