@@ -58,7 +58,11 @@ PersonaPulse builds upon ideas from two open-source ecosystems:
 - **Markdown Report Export:** Export complete experiment insights, metrics, and verbatim quotes as a `.md` report.
 - **Dual Database Persistence:** Works out-of-the-box locally with built-in **SQLite (`node:sqlite`)** and automatically switches to **PostgreSQL (`pg`)** when `DATABASE_URL` (Neon / Supabase / Render) is set.
 
-*(Add live dashboard screenshots here after deployment.)*
+### Live Dashboard Screenshots
+
+![PersonaPulse FinSaathi Benchmark Dashboard](public/screenshots/dashboard-finsaathi.jpg)
+
+![PersonaPulse PrepPilot AI Positioning Simulation](public/screenshots/dashboard-preppilot.jpg)
 
 ---
 
