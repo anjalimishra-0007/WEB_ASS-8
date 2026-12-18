@@ -128,8 +128,9 @@ npm start
 
 ## 9. Live Deployment & Portfolio Link
 
+- **Live Deployment:** [https://web-ass-8.vercel.app/](https://web-ass-8.vercel.app/)
+- **GitHub Repository:** [https://github.com/anjalimishra-0007/WEB_ASS-8](https://github.com/anjalimishra-0007/WEB_ASS-8)
 - **Personal Developer Domain:** [https://anjalimishra.dev](https://anjalimishra.dev)
-- **Live Project URL:** *(Update with your Vercel / Render URL once deployed)*
 
 ---
 
