@@ -99,8 +99,8 @@ PersonaPulse uses a **3-Stage Structured Gemini Pipeline** (`src/lib/gemini.ts`)
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/anjalimishra-0007/personapulse-ai.git
-cd personapulse-ai
+git clone https://github.com/anjalimishra-0007/WEB_ASS-8.git
+cd WEB_ASS-8
 
 # 2. Install dependencies
 npm install
