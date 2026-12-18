@@ -109,7 +109,8 @@ function resolveSqlitePath(): string {
 }
 
 async function createBackend(): Promise<DbBackend> {
-  const databaseUrl = process.env.DATABASE_URL?.trim();
+  const databaseUrl =
+    process.env.DATABASE_URL?.trim() || process.env.POSTGRES_URL?.trim();
   let backend: DbBackend;
 
   if (databaseUrl) {
